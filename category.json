@@ -1,0 +1,150 @@
+{
+  "Food & Dining": [
+    "Groceries",
+    "Restaurants",
+    "Cafe & Coffee",
+    "Fast Food",
+    "Food Delivery",
+    "Snacks",
+    "Alcohol & Beverages",
+    "Milk & Dairy"
+  ],
+  "Transport": [
+    "Fuel",
+    "Public Transport",
+    "Taxi & Cab",
+    "Auto Rickshaw",
+    "Parking",
+    "Toll",
+    "Vehicle Maintenance",
+    "Traffic Fines"
+  ],
+  "Housing": [
+    "Rent",
+    "Home Loan EMI",
+    "Maintenance & Society",
+    "Furniture",
+    "Home Repairs",
+    "Household Supplies",
+    "Home Decor"
+  ],
+  "Utilities": [
+    "Electricity",
+    "Water",
+    "Gas",
+    "Internet",
+    "Mobile Recharge",
+    "DTH & Cable",
+    "Waste Management",
+    "Landline"
+  ],
+  "Healthcare": [
+    "Doctor Consultation",
+    "Medicines",
+    "Lab Tests",
+    "Hospital",
+    "Dental",
+    "Vision",
+    "Fitness & Gym",
+    "Mental Health & Therapy"
+  ],
+  "Personal Care": [
+    "Salon & Spa",
+    "Cosmetics",
+    "Toiletries",
+    "Laundry",
+    "Grooming"
+  ],
+  "Shopping": [
+    "Clothes",
+    "Footwear",
+    "Electronics",
+    "Gadgets & Accessories",
+    "Gifts",
+    "Online Shopping",
+    "Home Appliances"
+  ],
+  "Education": [
+    "Tuition Fees",
+    "Online Courses",
+    "Books & Stationery",
+    "School / College Fees",
+    "Exam Fees",
+    "Coaching"
+  ],
+  "Entertainment": [
+    "Movies",
+    "OTT Subscriptions",
+    "Music Streaming",
+    "Games",
+    "Events & Concerts",
+    "Hobbies",
+    "Amusement Parks"
+  ],
+  "Travel": [
+    "Flights",
+    "Trains",
+    "Hotels & Stay",
+    "Visa & Documents",
+    "Local Sightseeing",
+    "Holiday Package",
+    "Cab & Local Transport (Travel)",
+    "auto"
+
+  ],
+  "Finance": [
+    "Bank Charges",
+    "Loan EMI",
+    "Credit Card Bill",
+    "Interest",
+    "Investments",
+    "Mutual Funds SIP",
+    "Tax Payment",
+    "Stocks & Trading"
+  ],
+  "Insurance": [
+    "Life Insurance",
+    "Health Insurance Premium",
+    "Vehicle Insurance Premium",
+    "Home Insurance",
+    "Term Insurance"
+  ],
+  "Family & Kids": [
+    "Child Care",
+    "School Supplies",
+    "Toys",
+    "Babysitting",
+    "Family Support",
+    "Kids Activities"
+  ],
+  "Pets": [
+    "Pet Food",
+    "Vet",
+    "Pet Accessories",
+    "Grooming"
+  ],
+  "Work & Business": [
+    "Office Supplies",
+    "Software Subscriptions",
+    "Coworking",
+    "Client Meeting",
+    "Professional Services",
+    "Business Travel"
+  ],
+  "Legal": [
+    "Legal Fees",
+    "Notary & Documentation",
+    "Government Fees"
+  ],
+  "Donations & Charity": [
+    "Religious Offering",
+    "NGO Donation",
+    "Community Help"
+  ],
+  "Miscellaneous": [
+    "Other",
+    "Unexpected Expense",
+    "Cash Withdrawal",
+    "Transfer to Self"
+  ]
+}
