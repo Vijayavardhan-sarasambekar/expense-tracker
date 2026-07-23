@@ -103,5 +103,19 @@ def categories():
     with open(CATEGORY_PATH,'r',encoding='utf-8') as f:
         return f.read()
 
+@mcp.tool()
+def delete_expense(id):
+    ''' Delete an expense from the database. '''
+    with sqlite3.connect(DB_PATH) as c:
+        deleted = c.execute('DELETE FROM expenses WHERE id = ?',(id))
+        return {"status":"ok","deleted":deleted.rowcount}
+
+@mcp.tool()
+def update_expense(id,date,amount,category,subcategory="",note=""):
+    ''' Update an expense in the database. '''
+    with sqlite3.connect(DB_PATH) as c:
+        cur = c.execute('UPDATE expenses SET date = ?, amount = ?, category = ?, subcategory = ?, note = ? WHERE id = ?',(date,amount,category,subcategory,note,id))
+        return {"status":"ok","updated":cur.rowcount}
+
 if __name__ == "__main__":
     mcp.run()
